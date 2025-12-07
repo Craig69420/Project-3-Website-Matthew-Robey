@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bytewave ’80</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/bytewave-logo.png">
+
+    <style>
+        /* Retro 80s font */
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Press Start 2P', monospace;
+            background: #1a1a2e;
+            color: #f8f8f8;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #2b0036, #003d4d);
+            border-bottom: 4px solid white;
+            padding: 10px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-shadow: 0 0 5px black;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .logo img {
+            height: 130px;
+        }
+
+        header nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+        }
+
+        .menu-icon {
+            font-size: 30px;
+            cursor: pointer;
+            color: white;
+        }
+
+        /* FEATURED ARTICLE */
+        .headline-container {
+            width: 95%;
+            margin: 30px auto;
+            background: linear-gradient(135deg, #2a0845, #6441a5);
+            border: 2px solid #ff00c8;
+            box-shadow: 0 0 15px #ff00c8;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .headline-container h1 a {
+            color: #ffffff !important;
+            text-shadow: 0 0 8px #ff00c8, 0 0 12px #00fff0;
+            text-decoration: none;
+        }
+
+        .headline-container p {
+            color: #e6e6e6;
+            text-shadow: 0 0 6px #000;
+        }
+
+        .headline-container .featured-img {
+            width: 100%;
+            height: 350px;
+            object-fit: contain;
+            border: 3px solid #00fff0;
+            border-radius: 15px;
+            background: #000;
+        }
+
+        /* ARTICLES */
+        .articles {
+            display: flex;
+            justify-content: space-around;
+            width: 95%;
+            margin: auto;
+            gap: 20px;
+            padding-bottom: 40px;
+        }
+
+        .article-card {
+            background: linear-gradient(135deg, #4b0082, #8a2be2);
+            padding: 20px;
+            width: 30%;
+            border-radius: 10px;
+            border: 2px solid #ff00c8;
+            box-shadow: 0 0 15px #ff00c8;
+            text-align: center;
+        }
+
+        .article-card h2 a {
+            color: #ffffff !important;
+            text-shadow: 0 0 6px #00fff0, 0 0 10px #ff00c8;
+            text-decoration: none;
+        }
+
+        .article-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background: #000;
+            border: 3px solid #00fff0;
+            border-radius: 8px;
+        }
+
+        .article-card small {
+            display: block;
+            margin-top: 10px;
+            color: #dcdcdc;
+            text-shadow: 0 0 4px #000;
+        }
+
+        .article-card h2 a:hover,
+        .headline-container h1 a:hover {
+            text-shadow: 0 0 10px #ff00c8, 0 0 18px #00fff0, 0 0 25px white;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(90deg, #2b0036, #003d4d);
+            border-top: 4px solid white;
+            padding: 30px 40px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+            color: white;
+        }
+
+        footer .logo img {
+            height: 110px;
+        }
+
+        .social-icons a {
+            font-size: 28px;
+            margin-right: 10px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 60px;
+            flex: 1 1 auto;
+        }
+
+        .footer-links ul {
+            min-width: 160px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        footer span {
+            flex: 1 1 100%;
+            text-align: center;
+            margin-top: 20px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/bytewave-logo.png" alt="Bytewave ’80 Logo">
+            </a>
+        </div>
+
+        <nav>
+            <a href="#">Computers</a> |
+            <a href="#">Music</a> |
+            <a href="#">Video Games</a> |
+            <a href="#">Cameras</a>
+        </nav>
+
+        <div class="menu-icon">☰</div>
+    </header>
+
+    <!-- FEATURED ARTICLE -->
+    <div class="headline-container">
+        <h1>
+            <a href="articles/nes-featured.html">Nintendo’s 8-Bit Breakthrough: The Story of the NES</a>
+        </h1>
+
+        <img class="featured-img" src="images/NES-Console-Set.png" alt="NES Console">
+
+        <p>By RetroRanger | March 3, 2025</p>
+    </div>
+
+    <!-- ARTICLE GRID -->
+    <div class="articles">
+
+        <!-- Game Boy -->
+        <div class="article-card">
+            <h2>
+                <a href="articles/gameboy-rise.html">The Rise of the Game Boy</a>
+            </h2>
+
+            <a href="articles/gameboy-rise.html">
+                <img src="images/Game-Boy-FL.png" alt="Nintendo Game Boy">
+            </a>
+
+            <small>By PixelPete | April 21, 2025</small>
+        </div>
+
+        <!-- Walkman -->
+        <div class="article-card">
+            <h2>
+                <a href="articles/walkman-revolution.html">Walkman Revolution</a>
+            </h2>
+
+            <a href="articles/walkman-revolution.html">
+                <img src="images/Original_Sony_Walkman_TPS-L2.JPG" alt="Sony Walkman">
+            </a>
+
+            <small>By CassetteQueen | July 1, 2025</small>
+        </div>
+
+        <!-- Apple II -->
+        <div class="article-card">
+            <h2>
+                <a href="articles/apple2-history.html">Apple II: A Home Computer Icon</a>
+            </h2>
+
+            <a href="articles/apple2-history.html">
+                <img src="images/Apple_II-IMG_7064.jpg" alt="Apple II Computer">
+            </a>
+
+            <small>By SiliconSteve | May 12, 2025</small>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/bytewave-logo.png" alt="Bytewave ’80 Logo">
+            </a>
+        </div>
+
+        <div class="social-icons">
+            <a href="https://www.facebook.com" target="_blank">📘</a>
+            <a href="https://www.twitter.com" target="_blank">🐦</a>
+            <a href="https://www.instagram.com" target="_blank">📸</a>
+            <a href="https://www.youtube.com" target="_blank">▶️</a>
+        </div>
+
+        <div class="footer-links">
+            <ul>
+                <li><strong><a href="about.html">About</a></strong></li>
+                <li><a href="history-of-tech.html">History of 80s Tech</a></li>
+                <li><a href="contributors.html">Contributors</a></li>
+            </ul>
+
+            <ul>
+                <li><strong><a href="support.html">Support</a></strong></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="help.html">Help Centre</a></li>
+            </ul>
+
+            <ul>
+                <li><strong><a href="terms.html">Terms of Use</a></strong></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="cookies.html">Cookie Policy</a></li>
+            </ul>
+
+            <ul>
+                <li><strong><a href="contact.html">Contact</a></strong></li>
+                <li><a href="mailto:info@80stecharchive.com">Email Us</a></li>
+                <li><a href="newsletter.html">Newsletter</a></li>
+            </ul>
+        </div>
+
+        <span>© 2025, Bytewave ’80</span>
+    </footer>
+
+</body>
+</html>

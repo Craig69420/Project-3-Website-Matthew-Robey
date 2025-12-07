@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bytewave ’80 – Nintendo’s 8-Bit Breakthrough</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="../images/bytewave-logo.png">
+
+    <style>
+        /* Retro 80s font */
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Press Start 2P', monospace;
+            background: #1a1a2e;
+            color: #f8f8f8;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #2b0036, #003d4d);
+            border-bottom: 4px solid white;
+            padding: 10px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-shadow: 0 0 5px black;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .logo img {
+            height: 130px;
+        }
+
+        header nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+        }
+
+        .menu-icon {
+            font-size: 30px;
+            cursor: pointer;
+            color: white;
+        }
+
+        /* ARTICLE PAGE MAIN CONTENT */
+        .article-wrapper {
+            width: 95%;
+            max-width: 1100px;
+            margin: 30px auto 50px auto;
+            background: linear-gradient(135deg, #2a0845, #3c1a60);
+            border: 2px solid #ff00c8;
+            box-shadow: 0 0 15px #ff00c8;
+            border-radius: 10px;
+            padding: 25px 25px 40px 25px;
+        }
+
+        .article-title {
+            font-size: 20px;
+            color: #ffffff;
+            text-align: center;
+            margin-bottom: 10px;
+            text-shadow: 0 0 8px #ff00c8, 0 0 12px #00fff0;
+        }
+
+        .article-meta {
+            text-align: center;
+            font-size: 10px;
+            color: #e6e6e6;
+            margin-bottom: 20px;
+            text-shadow: 0 0 4px #000;
+        }
+
+        .article-hero {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .article-hero img {
+            width: 100%;
+            max-height: 360px;
+            object-fit: contain;
+            border: 3px solid #00fff0;
+            border-radius: 15px;
+            background: #000;
+            box-shadow: 0 0 15px #00fff0;
+        }
+
+        .article-body {
+            font-size: 10px;
+            line-height: 1.6;
+        }
+
+        .article-body p {
+            margin-bottom: 18px;
+        }
+
+        .article-body h2 {
+            font-size: 12px;
+            color: #00fff0;
+            margin: 25px 0 10px 0;
+            text-shadow: 0 0 6px #00fff0, 0 0 10px #ff00c8;
+        }
+
+        .article-body ul {
+            padding-left: 20px;
+            margin-bottom: 18px;
+        }
+
+        .article-body li {
+            margin-bottom: 6px;
+        }
+
+        .back-link {
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        .back-link a {
+            color: #00fff0;
+            text-decoration: none;
+            text-shadow: 0 0 6px #00fff0, 0 0 10px #ff00c8;
+        }
+
+        .back-link a:hover {
+            text-shadow: 0 0 10px #ff00c8, 0 0 18px #00fff0, 0 0 25px white;
+        }
+
+        /* FOOTER*/
+        footer {
+            background: linear-gradient(90deg, #2b0036, #003d4d);
+            border-top: 4px solid white;
+            padding: 30px 40px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+            color: white;
+        }
+
+        footer .logo img {
+            height: 110px;
+        }
+
+        .social-icons a {
+            font-size: 28px;
+            margin-right: 10px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 60px;
+            flex: 1 1 auto;
+        }
+
+        .footer-links ul {
+            min-width: 160px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        footer span {
+            flex: 1 1 100%;
+            text-align: center;
+            margin-top: 20px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER  -->
+    <header>
+        <div class="logo">
+            <a href="../index.html">
+                <img src="../images/bytewave-logo.png" alt="Bytewave ’80 Logo">
+            </a>
+        </div>
+
+        <nav>
+            <a href="#">Computers</a> |
+            <a href="#">Music</a> |
+            <a href="#">Video Games</a> |
+            <a href="#">Cameras</a>
+        </nav>
+
+        <div class="menu-icon">☰</div>
+    </header>
+
+    <!-- MAIN ARTICLE CONTENT -->
+    <main class="article-wrapper">
+        <h1 class="article-title">Nintendo’s 8-Bit Breakthrough: The Story of the NES</h1>
+        <div class="article-meta">By RetroRanger | March 3, 2025</div>
+
+        <div class="article-hero">
+            <img src="../images/NES-Console-Set.png" alt="Nintendo Entertainment System Console">
+        </div>
+
+        <div class="article-body">
+            <p>
+                In the early 1980s, the video game industry in North America looked dead. 
+                After a flood of low-quality games and failing consoles, retailers didn’t want to touch 
+                another system. In Japan, though, Nintendo had a different story brewing: the 
+                <strong>Family Computer</strong>, or Famicom, was quietly becoming a phenomenon.
+            </p>
+
+            <h2>From Famicom to NES</h2>
+            <p>
+                Released in Japan in 1983, the Famicom combined colorful graphics, tight controls,
+                and arcade-quality games in a compact home console. When Nintendo decided to bring it
+                to the West, they knew the word “video game” scared retailers—so they rebranded it as
+                the <strong>Nintendo Entertainment System</strong>, or NES.
+            </p>
+            <p>
+                The redesign wasn’t just cosmetic. Nintendo added a front-loading cartridge slot to
+                make it feel like a VCR, bundled a “robot buddy” called <em>R.O.B.</em> for some sets,
+                and positioned the NES as an “entertainment system” rather than just a toy.
+            </p>
+
+            <h2>8-Bit Power at Home</h2>
+            <p>
+                Under the hood, the NES was powered by an 8-bit CPU and a custom Picture Processing
+                Unit (PPU) capable of smooth scrolling backgrounds and vibrant sprites. That might 
+                sound tiny by modern standards, but compared to earlier home consoles it was a 
+                pixel-pushing powerhouse.
+            </p>
+            <ul>
+                <li><strong>CPU:</strong> 8-bit Ricoh 2A03, based on the MOS 6502</li>
+                <li><strong>Resolution:</strong> 256 × 240 pixels</li>
+                <li><strong>Sound:</strong> 5-channel audio (pulse, triangle, noise, and DPCM)</li>
+            </ul>
+            <p>
+                What really made the NES shine was its game library. Franchises like
+                <em>Super Mario Bros.</em>, <em>The Legend of Zelda</em>, and <em>Metroid</em>
+                weren’t just popular—they defined what home console gaming could be.
+            </p>
+
+            <h2>Seal of Quality</h2>
+            <p>
+                Learning from the chaos of the 1983 crash, Nintendo enforced strict control over
+                which games could appear on its system. The gold “Nintendo Seal of Quality” became
+                a promise that a game had at least passed basic technical and design checks.
+            </p>
+            <p>
+                Third-party publishers like Capcom, Konami, and Square created hits that are still 
+                beloved today, from <em>Mega Man</em> to <em>Castlevania</em> and <em>Final Fantasy</em>.
+            </p>
+
+            <h2>Legacy of the NES</h2>
+            <p>
+                By the end of the 1980s, the NES had done the impossible: it revived the home
+                console market and turned Nintendo into a household name worldwide. Many of the 
+                design ideas it introduced—D-pad controllers, save files, strong first-party
+                franchises—are still industry standards.
+            </p>
+            <p>
+                Today, whether you’re blowing on a cartridge (you’re not <em>supposed</em> to, but
+                we all did it) or replaying classics on modern hardware, the NES remains a symbol
+                of 8-bit creativity. It wasn’t just a console; it was the launchpad for decades of
+                gaming history.
+            </p>
+
+            <div class="back-link">
+                <a href="../index.html">← Back to Bytewave ’80 Homepage</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER (same as index) -->
+    <footer>
+        <div class="logo">
+            <a href="../index.html">
+                <img src="../images/bytewave-logo.png" alt="Bytewave ’80 Logo">
+            </a>
+        </div>
+
+        <div class="social-icons">
+            <a href="https://www.facebook.com" target="_blank">📘</a>
+            <a href="https://www.twitter.com" target="_blank">🐦</a>
+            <a href="https://www.instagram.com" target="_blank">📸</a>
+            <a href="https://www.youtube.com" target="_blank">▶️</a>
+        </div>
+
+        <div class="footer-links">
+            <ul>
+                <li><strong><a href="../about.html">About</a></strong></li>
+                <li><a href="../history-of-tech.html">History of 80s Tech</a></li>
+                <li><a href="../contributors.html">Contributors</a></li>
+            </ul>
+
+            <ul>
+                <li><strong><a href="../support.html">Support</a></strong></li>
+                <li><a href="../faq.html">FAQ</a></li>
+                <li><a href="../help.html">Help Centre</a></li>
+            </ul>
+
+            <ul>
+                <li><strong><a href="../terms.html">Terms of Use</a></strong></li>
+                <li><a href="../privacy.html">Privacy Policy</a></li>
+                <li><a href="../cookies.html">Cookie Policy</a></li>
+            </ul>
+
+            <ul>
+                <li><strong><a href="../contact.html">Contact</a></strong></li>
+                <li><a href="mailto:info@80stecharchive.com">Email Us</a></li>
+                <li><a href="../newsletter.html">Newsletter</a></li>
+            </ul>
+        </div>
+
+        <span>© 2025, Bytewave ’80</span>
+    </footer>
+
+</body>
+</html>
